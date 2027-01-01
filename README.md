@@ -120,6 +120,12 @@ examples/
 
 ## Install
 
+### Try Online (No Local Setup)
+
+如果只想先试效果，无需复制本地 Skill 目录，可以直接在浏览器中[输入主题在线生成小红书封面方案与提示词](https://socialistic.ai/zh/skill/cover-anchor-system-dca291?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=hyperlink)（支持上传旧封面做诊断打分与改版，默认保持无作者水印规则）。
+
+### Local Install
+
 Copy the `cover-anchor-system` folder into your local skills directory, then call it when designing covers:
 
 ```text
